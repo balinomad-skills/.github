@@ -6,19 +6,19 @@ Each repository below is one self-contained skill. Every skill follows the [Agen
 
 ## Skills
 
-| Skill                                                                     | Covers                                                                                                                                    |
-| ------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| [go-standards](https://github.com/codecanon/go-standards)                 | Error handling, concurrency, generics, interfaces, HTTP services, database access, testing, performance, and CI, current through Go 1.27. |
-| [bash-standards](https://github.com/codecanon/bash-standards)             | Strict mode, error handling, security, testing with ShellCheck and BATS.                                                                  |
-| [javascript-standards](https://github.com/codecanon/javascript-standards) | Browser and Node.js conventions, async patterns, testing.                                                                                 |
-| [php-standards](https://github.com/codecanon/php-standards)               | PSR-12, types, framework conventions for Laravel, Symfony, and CodeIgniter.                                                               |
+| Skill                                                                            | Covers                                                                                                                                    |
+| -------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| [go-standards](https://github.com/balinomad-skills/go-standards)                 | Error handling, concurrency, generics, interfaces, HTTP services, database access, testing, performance, and CI, current through Go 1.27. |
+| [bash-standards](https://github.com/balinomad-skills/bash-standards)             | Strict mode, error handling, security, testing with ShellCheck and BATS.                                                                  |
+| [javascript-standards](https://github.com/balinomad-skills/javascript-standards) | Browser and Node.js conventions, async patterns, testing.                                                                                 |
+| [php-standards](https://github.com/balinomad-skills/php-standards)               | PSR-12, types, framework conventions for Laravel, Symfony, and CodeIgniter.                                                               |
 
 ## Install
 
 **Claude Code**: clone straight into the skills folder, the repo name already matches the skill name, so nothing needs renaming.
 
 ```bash
-git clone https://github.com/codecanon/go-standards ~/.claude/skills/go-standards
+git clone https://github.com/balinomad-skills/go-standards ~/.claude/skills/go-standards
 ```
 
 **claude.ai**: download `dist/<name>.zip` from a repo's latest release, or build it yourself with `scripts/package.sh`, then upload at Customize > Skills.
