@@ -6,12 +6,12 @@ Each repository is one self-contained skill. Every skill follows the [Agent Skil
 
 ## Coding Skills
 
-| Skill                                                                | Status  |
-| -------------------------------------------------------------------- | ------- |
-| [go-standards](https://github.com/balinomad-skills/go-standards)     | v1.2.2  |
-| [bash-standards](https://github.com/balinomad-skills/bash-standards) | v1.1.0  |
-| [php-standards](https://github.com/balinomad-skills/php-standards)   | Planned |
-| [code-deslop](https://github.com/balinomad-skills/code-deslop)       | Planned |
+| Skill                                                                |                                              Status                                               |
+| -------------------------------------------------------------------- | :-----------------------------------------------------------------------------------------------: |
+| [go-standards](https://github.com/balinomad-skills/go-standards)     |  ![Latest release](https://img.shields.io/github/v/release/balinomad-skills/go-standards?label=)  |
+| [bash-standards](https://github.com/balinomad-skills/bash-standards) | ![Latest release](https://img.shields.io/github/v/release/balinomad-skills/bash-standards?label=) |
+| [php-standards](https://github.com/balinomad-skills/php-standards)   |                                              Planned                                              |
+| [code-deslop](https://github.com/balinomad-skills/code-deslop)       |                                              Planned                                              |
 
 <!--
 | [javascript-standards](https://github.com/balinomad-skills/javascript-standards) | Planned |
@@ -19,11 +19,11 @@ Each repository is one self-contained skill. Every skill follows the [Agent Skil
 
 ## Writing Skills
 
-| Skill                                                                        | Status  |
-| ---------------------------------------------------------------------------- | ------- |
-| [controlled-english](https://github.com/balinomad-skills/controlled-english) | v1.0.0  |
-| [technical-writing](https://github.com/balinomad-skills/technical-writing)   | Planned |
-| [business-writing](https://github.com/balinomad-skills/business-writing)     | Planned |
+| Skill                                                                        | Status                                                                                                |
+| ---------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| [controlled-english](https://github.com/balinomad-skills/controlled-english) | ![Latest release](https://img.shields.io/github/v/release/balinomad-skills/controlled-english?label=) |
+| [technical-writing](https://github.com/balinomad-skills/technical-writing)   | Planned                                                                                               |
+| [business-writing](https://github.com/balinomad-skills/business-writing)     | Planned                                                                                               |
 
 ## Install
 
